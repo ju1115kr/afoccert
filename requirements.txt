@@ -11,7 +11,7 @@ colorama==0.2.7
 coverage==3.7.1
 cryptography==1.2.2
 cssselect==0.9.1
-Django==1.9.1
+Django==5.2.20
 dominate==2.1.17
 enum34==1.1.2
 eventlet==0.18.1
