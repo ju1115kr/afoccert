@@ -80,7 +80,7 @@ urllib3==1.14
 visitor==0.1.2
 w3lib==1.13.0
 webencodings==0.5
-Werkzeug==0.11.4
+Werkzeug==3.1.9
 Whoosh==2.6.0
 WTForms==2.1
 yolk==0.4.3
