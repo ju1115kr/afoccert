@@ -33,7 +33,7 @@ Flask-SocketIO==2.0
 Flask-WhooshAlchemy==0.6
 Flask-WTF==0.12
 ForgeryPy==0.1
-gevent==1.0.2
+gevent==23.9.0
 greenlet==0.4.9
 gunicorn==19.6.0
 html5lib==0.9999999999.dev0
