@@ -14,7 +14,7 @@ cssselect==0.9.1
 Django==1.9.1
 dominate==2.1.17
 enum34==1.1.2
-eventlet==0.18.1
+eventlet==0.40.3
 flake8==2.4.1
 Flask==0.10.1
 Flask-Bootstrap==3.3.5.7
