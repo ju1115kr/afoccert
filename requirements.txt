@@ -76,7 +76,7 @@ six==1.10.0
 SQLAlchemy==1.0.12
 Twisted==15.5.0
 twython==3.3.0
-urllib3==1.14
+urllib3==2.8.0
 visitor==0.1.2
 w3lib==1.13.0
 webencodings==0.5
