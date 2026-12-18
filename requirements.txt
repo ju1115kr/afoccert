@@ -61,7 +61,7 @@ Pygments==2.0.2
 pyOpenSSL==0.15.1
 python-dateutil==2.4.2
 python-editor==0.5
-python-engineio==0.8.7
+python-engineio==4.13.2
 python-socketio==1.0
 pytz==2015.7
 queuelib==1.4.2
